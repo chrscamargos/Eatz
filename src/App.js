@@ -1,5 +1,5 @@
 import { View } from "react-native";
-import { HomeScreen } from "./screens/HomeScreen";
+import { StartScreen } from "./screens/StartScreen";
 import {
   useFonts,
   Outfit_300Light,
@@ -20,7 +20,7 @@ export default function App() {
   
   return (
     <View style={{ flex: 1 }}>
-      <HomeScreen />
+      <StartScreen />
     </View>
   );
 }

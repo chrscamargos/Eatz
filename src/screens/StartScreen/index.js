@@ -7,7 +7,7 @@ import { SafeAreaView } from "react-native-safe-area-context"
 import { SubmitButton } from "../../components/SubmitButton"
 
 
-export const HomeScreen = () => {
+export const StartScreen = () => {
     return (
         <View style={styles.containerHomeScreen}>
             <View style={styles.header}>
