@@ -8,6 +8,7 @@ import {
   Outfit_700Bold,
 } from '@expo-google-fonts/outfit';
 import { HomeScreen } from "./screens/HomeScreen";
+import { DetailsScreen } from "./screens/DetailsScreen";
 
 export default function App() {
   const [fontsLoaded] = useFonts({
@@ -22,7 +23,8 @@ export default function App() {
   return (
     <View style={{ flex: 1 }}>
       {/* <StartScreen /> */}
-      <HomeScreen/>
+      {/* <HomeScreen/> */}
+      <DetailsScreen/>
     </View>
   );
 }
