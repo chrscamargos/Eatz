@@ -20,8 +20,7 @@ export const DetailsScreen = ({ name, description, total }) => {
 
             <View>
                 <Text> Opções disponíveis:</Text>
-                <AvaliableOptions />
-                <AvaliableOptions />
+                <AvaliableOptions size="Média" price={90} selected={false} onPress={() => { }} />
             </View>
 
             <View>
