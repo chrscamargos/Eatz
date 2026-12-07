@@ -6,7 +6,7 @@ export const styles = StyleSheet.create({
     card: {
         flexDirection: "row",
         alignItems: "center",
-        backgroundColor: colors.colorOffWhite,
+        backgroundColor: colors.colorWhite,
         borderRadius: 15,
         paddingVertical: 8,
         paddingHorizontal: 16,
@@ -27,11 +27,23 @@ export const styles = StyleSheet.create({
         width: 54,
         height: 35,
         borderRadius: 20,
-        marginLeft: 150
     },
     icon: {
         width: 24,
         height: 24,
-        resizeMode: "contain",
     },
-})
+    portion: {
+        flexDirection: "row",
+        alignItems: "center",
+        marginLeft: "auto",
+        gap: 21
+    },
+    button: {
+        width: 32,
+        height: 32,
+        borderRadius: 16,
+        justifyContent: "center",
+        alignItems: "center",
+    },
+}
+)

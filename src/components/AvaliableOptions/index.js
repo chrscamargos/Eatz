@@ -14,14 +14,16 @@ export const AvaliableOptions = ({ size, price, selected, onPress }) => {
                 </Text>
             </View>
 
-            <Image source={productImage} style={styles.image} />
+            <View style={styles.portion}>
+                <Image source={productImage} style={styles.image} />
 
-            <Pressable onPress={onPress} style={styles.button}>
-                <Image
-                    source={selected ? removeIcon : addIcon}
-                    style={styles.icon}
-                />
-            </Pressable>
+                <Pressable onPress={onPress} style={styles.button}>
+                    <Image
+                        source={selected ? removeIcon : addIcon}
+                        style={styles.icon}
+                    />
+                </Pressable>
+            </View>
         </View>
     )
 }
