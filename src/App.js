@@ -9,6 +9,7 @@ import {
 } from '@expo-google-fonts/outfit';
 import { HomeScreen } from "./screens/HomeScreen";
 import { DetailsScreen } from "./screens/DetailsScreen";
+import { CartScreen } from "./screens/CartScreen";
 
 export default function App() {
   const [fontsLoaded] = useFonts({
@@ -24,7 +25,8 @@ export default function App() {
     <View style={{ flex: 1 }}>
       {/* <StartScreen /> */}
       {/* <HomeScreen/> */}
-      <DetailsScreen/>
+      {/* <DetailsScreen/> */}
+      <CartScreen />
     </View>
   );
 }
