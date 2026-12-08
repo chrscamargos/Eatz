@@ -14,6 +14,7 @@ export const colors = {
     colorSun: "#FFC531",
     colorButter: "#FFF0C2",
     colorBasil: "#2F7A49",
+    colorStone: "#8E8E93",
      
     // ------ neutral ------
     colorWhite: "#FFF",
