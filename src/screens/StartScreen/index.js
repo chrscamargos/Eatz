@@ -5,9 +5,12 @@ import logo from "../../assets/images/logo.png"
 import line from "../../assets/images/line.png"
 import { SafeAreaView } from "react-native-safe-area-context"
 import { SubmitButton } from "../../components/SubmitButton"
+import { useNavigation } from "@react-navigation/native"
 
 
-export const StartScreen = () => {
+export const StartScreen = ({}) => {
+    const navigation = useNavigation()
+
     return (
         <View style={styles.containerHomeScreen}>
             <View style={styles.header}>
@@ -29,7 +32,7 @@ export const StartScreen = () => {
                 </View>
 
                 <View style={styles.inputArea}>
-                    <SubmitButton title="Entrar" variant="primary" />
+                    <SubmitButton title="Entrar" variant="primary" onPress={() => navigation.navigate("home")} />
 
                     <View style={styles.or}>
                         <Image source={line} />
@@ -37,7 +40,7 @@ export const StartScreen = () => {
                         <Image source={line} />
                     </View>
 
-                    <SubmitButton title="Continuar com o Google" variant="outline" />
+                    <SubmitButton title="Continuar com o Google" variant="outline" onPress={() => navigation.navigate("home")} />
                     <Pressable>
                         <Text style={styles.noAccount}>Não tenho uma conta</Text>
                     </Pressable>
