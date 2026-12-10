@@ -7,8 +7,11 @@ import visaCard from "../../assets/icons/visa_card.png"
 import chatIcon from "../../assets/icons/chat.png"
 import bellIcon from "../../assets/icons/bell.png"
 import settingsIcon from "../../assets/icons/settings.png"
+import { useNavigation } from "@react-navigation/native"
 
 export const MyAccount = () => {
+    const navigation = useNavigation()
+
     return (
         <View style={styles.containerMyAccount}>
             <ScrollView
@@ -17,7 +20,7 @@ export const MyAccount = () => {
                 showsVerticalScrollIndicator={false}
             >
                 <View style={styles.header}>
-                    <Pressable style={styles.backButton}>
+                    <Pressable style={styles.backButton} onPress={() => navigation.navigate("home")}>
                         <Image source={backArrow} />
                     </Pressable>
                 </View>
