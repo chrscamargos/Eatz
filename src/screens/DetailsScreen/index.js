@@ -1,16 +1,20 @@
-import { Image, Text, View } from "react-native"
+import { Image, Pressable, Text, View } from "react-native"
 import sushiProduct from "../../assets/images/sushi_product.png"
 import backArrow from "../../assets/icons/back-white.png"
 import { AvaliableOptions } from "../../components/AvaliableOptions"
 import { AddCart } from "../../components/AddCart"
 import { styles } from "./style"
+import { useNavigation } from "@react-navigation/native"
 
 export const DetailsScreen = () => {
+    const navigation = useNavigation()
     return (
         <View style={styles.screen}>
             <View style={styles.containerTop}>
                 <Image source={sushiProduct} style={styles.banner} />
-                <Image source={backArrow} style={styles.back} />
+                <Pressable style={styles.back} onPress={() => navigation.navigate("home")}>
+                    <Image source={backArrow}/>
+                </Pressable>
             </View>
 
             <View style={styles.containerBottom}>
