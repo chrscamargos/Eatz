@@ -6,17 +6,19 @@ import { BagItemList } from "../../components/BagItemList"
 import { OrderSummary } from "../../components/OrderSummary"
 import sushiImage from "../../assets/images/sushi_product.png"
 import buttonBack from "../../assets/icons/back-white.png"
+import { useNavigation } from "@react-navigation/native"
 
 export const CartScreen = () => {
     const subtotal = 190
     const delivery = 7
     const total = subtotal + delivery
+    const navigation = useNavigation()
 
     return (
         <SafeAreaView style={styles.screen} edges={["top"]}>
             <ScrollView style={styles.scroll} contentContainerStyle={styles.content}>
                 <View style={styles.Header}>
-                    <Pressable style={styles.backButton}>
+                    <Pressable style={styles.backButton} onPress={() => navigation.navigate("home")} >
                         <Image source={buttonBack} />
                     </Pressable>
                     <Text style={styles.textHeader}>Sacola</Text>
