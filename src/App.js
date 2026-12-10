@@ -11,6 +11,7 @@ import { HomeScreen } from "./screens/HomeScreen";
 import { DetailsScreen } from "./screens/DetailsScreen";
 import { CartScreen } from "./screens/CartScreen";
 import { MyAccount } from "./screens/MyAccountScreen";
+import { AppRouter } from "./routes/router";
 
 export default function App() {
   const [fontsLoaded] = useFonts({
@@ -28,7 +29,8 @@ export default function App() {
       {/* <HomeScreen/> */}
       {/* <DetailsScreen/> */}
       {/* <CartScreen /> */}
-      <MyAccount />
+      {/* <MyAccount /> */}
+      <AppRouter />
     </View>
   );
 }
