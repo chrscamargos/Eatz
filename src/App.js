@@ -10,6 +10,7 @@ import {
 import { HomeScreen } from "./screens/HomeScreen";
 import { DetailsScreen } from "./screens/DetailsScreen";
 import { CartScreen } from "./screens/CartScreen";
+import { MyAccount } from "./screens/MyAccountScreen";
 
 export default function App() {
   const [fontsLoaded] = useFonts({
@@ -26,7 +27,8 @@ export default function App() {
       {/* <StartScreen /> */}
       {/* <HomeScreen/> */}
       {/* <DetailsScreen/> */}
-      <CartScreen />
+      {/* <CartScreen /> */}
+      <MyAccount />
     </View>
   );
 }
