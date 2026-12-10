@@ -4,7 +4,7 @@ import { colors } from "../../themes/colors";
 export const styles = StyleSheet.create({
     containerNavbar: {
         position: "absolute",
-        bottom: 20,
+        bottom: 40,
         alignSelf: "center",
         backgroundColor: colors.colorTomato,
         flexDirection: "row",
